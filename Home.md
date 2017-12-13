@@ -1,18 +1,11 @@
-<div id="Ad1" data-type="ad" data-publisher="" data-zone="ron" style="width: 300px; height: 250px; margin: 0px auto;" data-site="C-languagetranslator" data-format="300x250"> 
- 
-<script type='text/javascript'>
-function _dmBootstrap(file) {
-    var _dma = document.createElement('script');
-    _dma.type = 'text/javascript';
-    _dma.async = true;
-    _dma.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + file;
-    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(_dma);
-}
-function _dmFollowup(file) { if (typeof DMAds === 'undefined') _dmBootstrap('cdn2.DeveloperMedia.com/a.min.js'); }
-(function () { _dmBootstrap('cdn1.DeveloperMedia.com/a.min.js'); setTimeout(_dmFollowup, 2000); })();
-</script>
-
-Welcome to the roslyn wiki!
-</div>
+<SCRIPT type="text/javascript">
+<!--  to hide script contents from old browsers
+  function square(i) {
+    document.write("The call passed ", i ," to the function.","<BR>")
+    return i * i
+  }
+  document.write("The function returned ",square(5),".")
+// end hiding contents from old browsers  -->
+</SCRIPT>
 
 first page
